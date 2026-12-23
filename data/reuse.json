@@ -1,73 +1,7 @@
 {
   "topic": "reuse",
-  "updated_at_utc": "2026-12-22T03:37:32.458816+00:00",
+  "updated_at_utc": "2026-12-23T02:59:44.752214+00:00",
   "items": [
-    {
-      "title": "埼玉県越谷市とマーケットエンタープライズ、リユース活用による空き家対策で連携事業を開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14dkFYRWhDSk40TlZ2YV8xSHJqb1NnZEpvbnNYb0VfcnZIUFE3NXRubEozdWxJMUdIVFpnd1F4M3Vja3hydEw1SFNscW1vS2U5aXoybVp3N2FacVlpS2NYSURTNUs5MjZ4?oc=5",
-      "published": "Mon, 30 Nov 2026 12:45:37 GMT",
-      "source": "ニコニコニュース"
-    },
-    {
-      "title": "福岡県大牟田市が不要品リユース事業で「おいくら」と連携を開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQYUw1Qm1LT1J5amFLYjRLa1RlMC1aYUo2ZWwxMGFfdDlWeE5ZZExsUWY2S09DUmZZRmZ6Q1psS3p2Rk96a2daX0JTM3RONlYzdmppODBFNlFiM0E3LUxBUmlzSDdPYzZP?oc=5",
-      "published": "Thu, 26 Nov 2026 20:30:12 GMT",
-      "source": "ニコニコニュース"
-    },
-    {
-      "title": "ゴールドプラザ 買取店で売り場併設推進 - リユース経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aSDgzZG93OXBoWm1ydTRKTzVUcG5kS1RBd2o3YkhHT19janpMTm8ycWtZU1F6OVNoWXJmZmt6dHNkYVpNVGExSUpwVlE5eUJv?oc=5",
-      "published": "Thu, 02 Jan 2025 08:00:00 GMT",
-      "source": "リユース経済新聞"
-    },
-    {
-      "title": "「業界地図 主要新刊書店のリユース参入状況」既存売場をリユースに転換 - リユース経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkUFNwWlpIV3VBblJrZWNxWHllRzUxS093TmxKbHExeHQ4djhNTlcyb0hlZS1XZldOY3N5aENMWmJmSmo5R1BBaWI0eHhRcG5I?oc=5",
-      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "リユース経済新聞"
-    },
-    {
-      "title": "粗大ごみのリユース事業を始めました - 土浦市",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaGNxOFVXSlV3M25jeHFqbGh0ZU9qaE1oSnNZVmx2Ykw5Z3BETERJclNxUFN5VmRrQ2p0V21oVHJqUElsU2gwV19MdGo4YTRNNE1FYnlXNW4zV2pzVXpSNWVzT1Y2d1g0SjV5R3lCZEpYQ3JVbERKSUQ4ajYwMjdueDNNZjBFOHo5R3VBeQ?oc=5",
-      "published": "Mon, 30 Nov 2026 06:42:05 GMT",
-      "source": "土浦市"
-    },
-    {
-      "title": "リユース事業の事業承継および株式会社SRPによる事業開始のお知らせ - 東大阪経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YaEc5QWZMQlg1b2VGUjJMQUNrMzZuMHk5Y3R2S2JoTEFXSUtVb19ZY2FTN1k2dHJxVGUzRjVKeVptLVB3a09Jdm0yVG5sM1NxbzNNMnNkcTZobVk?oc=5",
-      "published": "Tue, 01 Dec 2026 05:22:03 GMT",
-      "source": "東大阪経済新聞"
-    },
-    {
-      "title": "茨城県土浦市が不要品リユース事業で「おいくら」と連携を開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wemRfUWJYWXh1eUhTcGo0UWg0X2EyYkhVeEZxQ2l0andWd2lKOVdyX2k0TklQZFNyNzU0SmlTb2xUNjk5T2tXRkpiTmNGcXJXdkFuRQ?oc=5",
-      "published": "Mon, 30 Nov 2026 18:00:26 GMT",
-      "source": "ニコニコニュース"
-    },
-    {
-      "title": "「日本には『隠れ資産』が91兆円も…」 買取大吉が急増する背景 「Used in Japan」目当てのインバウンドも（デイリー新潮） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56bDEyZjREeVBjNjlwM28zaGRPbS1zNG9mWEFfMlRTRllSWnBRRDU3MVB3Wl9sTkVHMHlkZHRDQ1p3blJsaVZvTmh0aWZWUlAzTlB3aXJoV2U4R2V5Y3JWcC14SXVCV2tORVJ4dEFweGNpblpMTWljVHlJNTJCQVE?oc=5",
-      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "source": "Yahoo!ニュース"
-    },
-    {
-      "title": "【海外中古市場データ】タイ向けに白物家電の注文が増加 - リユース経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tNE1RWEhJT2dMRXNmYm4wUk50VmlFLXgwUFJENmlNM1FGdlZNOVlWXzM1Vk0yRXZtLXpzRnNIdWRRYUVDWktTOVVNeWlGdTBR?oc=5",
-      "published": "Tue, 01 Dec 2026 04:01:01 GMT",
-      "source": "リユース経済新聞"
-    },
-    {
-      "title": "古物商等許可申請手続等の概要について - 広島県公式ホームページ",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kSFRsWTZVRU1hbmtjWkI1UVBrNl9Mb3pGSmpUdFZNNFhqZG5wN3NkM3NzVWNOajdVTGxRN3NPaHVEbnJ3dUtFZEVpbFVwbTdnZFR6VTZzTTd6bEZTTElqZUp0aDFYcS1Cb3hmNUxhem85UXNU?oc=5",
-      "published": "Mon, 26 Jan 2026 08:00:00 GMT",
-      "source": "広島県公式ホームページ"
-    },
-    {
-      "title": "金買取相場に上値余地 - リユース経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JdGd2dnVOMkRJOFhFZEU1NU1PTjhNVEh2VW4tMkVhTVBNOE5JOTA4X21qc1o4Z0FnU0lKaXJmbVptZ2JrbGJjLW1FOF82Rms?oc=5",
-      "published": "Sat, 08 Apr 2023 07:00:00 GMT",
-      "source": "リユース経済新聞"
-    },
     {
       "title": "埼玉県伊奈町が不要品リユース事業で「おいくら」と連携を開始 - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMX2VneHRZSUVjTWZqdUc5VWRjLVlTZklNa2c3N1k4RGlLOVEwZm9CWWMxUDBkNUtjSmxvS2dIcllmVDN1eG1XR2Q3cFJZRkJ3UHRvWXJkRVQyanFCQ0NGdGFGTDZmM21J?oc=5",
@@ -901,6 +835,72 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5RGZBVWx3WTU0M0REOGF3VWczS1RSa0UtN1VCXzhINVpoTTRZX2pmTmU5Z21mbXU0SmZWQllCZURqUnc3UE1TdzlESHNPbmtQamNwQm12NUVkeWpmcnNMZ3FUeWZVRFFvTzBV?oc=5",
       "published": "Wed, 19 Aug 2026 07:00:00 GMT",
       "source": "PR TIMES"
+    },
+    {
+      "title": "「Lucent、「純金両替所」枚方に1号店」 - リユース経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UT09jczZ5ZGVUcWJCTnZlQWhLUllJS1ZHaFkzQUFxdGw1R2hncndQWllwRFI0bFJsS3lmOW5fNmpaU3U5dFl4X21rMDRBTW91?oc=5",
+      "published": "Wed, 23 Dec 2026 02:01:43 GMT",
+      "source": "リユース経済新聞"
+    },
+    {
+      "title": "【イベントレポート】百貨店出店数 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HYWEwVFYxYlAxUWkxajVOT2s1OVNlcW8xNm1xR0x2Qjc1TUg5RkZLUE1UeHhBZ0ZFUHljd1FkeDV1VXg2Y3FxMHo4SG1KeS1NVERFenJ1UFZhZXNCenZDZ29nUWt6NVVB?oc=5",
+      "published": "Tue, 22 Dec 2026 18:30:10 GMT",
+      "source": "ニコニコニュース"
+    },
+    {
+      "title": "【オークファングループ×ReYuu Japan】ライブコマース事業をリユース分野へ拡大、業務提携を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yZ3RiMXdpb1NYQUhPS2locnRtZmNqSEtyMVZ3dkVpQ0ZqMkxLT2N5cjUxYlNkTjJhZFJQMi1IcFdnQWNOU1FZQ3hqSnRhdzBQbjdCWUk5UVY4MHdrUFNlT29FY0dyelZNLXpj?oc=5",
+      "published": "Tue, 22 Dec 2026 07:00:01 GMT",
+      "source": "PR TIMES"
+    },
+    {
+      "title": "【イベントレポート】百貨店出店数 No.1（※1）総合リユース業のタイムレス 受賞者がグループアワードである「BUYSELL GROUP AWARD 2026」に出席 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkODJyRkdCeTdQN3V6NUY1WXVxSkU0ZnhMdGpIdmpSQWIzandXTHlmMnUtT3dFRXc4ZEQtVThOLWVrWURuNkRMeHZrNGRIVFlCSWFNR1VZVDNUV2hMdGFkdVhwYVpSQzhrN2k0NHJVNjU3dw?oc=5",
+      "published": "Tue, 22 Dec 2026 06:40:00 GMT",
+      "source": "Infoseek"
+    },
+    {
+      "title": "マーケットエンタープライズ、御前崎市が不要品処分の需要が高まる年末に向けリユース事業で「おいくら」と連携を開始 - https://kabu-ir.com/",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtRC1KNTBQZkNBTHJrSnM4UW1DRHZJYWJCYU9wa3h1YkNtdldPMFBnSHpyQnp2d0NyM2xxQmFwejJFWExuUFRHV3lJeVhwMTJYRlJhdQ?oc=5",
+      "published": "Tue, 22 Dec 2026 07:58:48 GMT",
+      "source": "https://kabu-ir.com/"
+    },
+    {
+      "title": "御前崎市が不要品処分の需要高まる年末に向けリユース事業で「おいくら」と連携を開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HTDNBam1UQ1pDdG5hdXk0TnhMUDMxVUdMLWlJUGx3Y1FfMEtObEtLYk1tQkUxalJUWGJzZDloQzFqNHJNVGx4WUNjNEg3dG43YWZQNUFJMGdTYkN2a2p3emgyTFQxdUxvN01uQVI4cFRnd2ZPTWc?oc=5",
+      "published": "Tue, 22 Dec 2026 18:15:37 GMT",
+      "source": "ニコニコニュース"
+    },
+    {
+      "title": "【海外中古市場データ】タイ向けに釣竿・リールの需要高まる - リユース経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByN3JvT045WGlXQjN5UVY1Z3F1N0diaWZ2MVREQmlvSkx2Rk5xZ1BDUzR0bFd5MG4wLTV6dlRyTHpMYjBWSFpmVDBVV285RnN6?oc=5",
+      "published": "Tue, 22 Dec 2026 04:04:36 GMT",
+      "source": "リユース経済新聞"
+    },
+    {
+      "title": "【イベントレポート】リユース業界バイセルグループの株式会社タイムレス 単体でも「TIMELESS AWARD 2026」開催 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RcGc0RF9sWGlIeFNFMnJkN1VjN1RvTnB2R3dNU1BELWF3X29iZmp6a09zOHhhODQzWHpWOThzRmlRRWVpeWFCUmtldFE1ZHJsdG1NUk04RnRsLUtmSnloaE9YZjhoYzFadXpkMlM1bmw5eGNvdUE?oc=5",
+      "published": "Tue, 22 Dec 2026 14:00:24 GMT",
+      "source": "ニコニコニュース"
+    },
+    {
+      "title": "マーケットエンタープライズ、自治体の使用済みGIGA端末の買取・リユース特設サイトを公開 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlVU5sei1nRnhqRWdLU0hreW9icXpjNjVEb05XdG15ekc2SWZReHh4Um4tUWhEVkduOW5xMDUzNGtlMUZSbzdoOVhxTzM3MkdMcm55X1Z0WmpGZ2I1RVlzTlBTSDJmc0duVG1WTXV1Rmpfdw?oc=5",
+      "published": "Fri, 18 Dec 2026 11:15:28 GMT",
+      "source": "Infoseek"
+    },
+    {
+      "title": "小林洋行G、貴金属・ブランド買取に参入 - リユース経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jaE5Bc2RHX2xGYnZrR3hfVnlvR3hTRWk0cnFlZHh5OGFKM043YVFMa2ZuT3JBUTh5NVZqaGtsdC15NS1yVmZQV25RUmlHN0x3?oc=5",
+      "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "source": "リユース経済新聞"
+    },
+    {
+      "title": "訪問購入3社に 9ヵ月業務停止命令 - リユース経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBia0tVYkZ1d2pkQVg1TVdNU241ckdmQTFPZW5JNjE2NkdCejFhdVJ0V0pYSlhEQ0pOLWo3RWZoakVyd3JyTlRWbUw0bzJXMFZX?oc=5",
+      "published": "Sat, 22 Aug 2026 07:00:00 GMT",
+      "source": "リユース経済新聞"
     }
   ]
 }
